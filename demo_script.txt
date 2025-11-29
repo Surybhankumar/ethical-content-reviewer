@@ -1,0 +1,6 @@
+Demo Video Script (approx 60 seconds):
+1) (0-8s) Intro: "Hi — I'm Surybhan. This is Ethical Content Reviewer, a multi-agent AI tool for safe content."
+2) (8-20s) Problem: "Online platforms face toxic content..."
+3) (20-35s) Demo: Show typing a toxic sentence and clicking 'Check Content' — show label, score, suggestions, redaction.
+4) (35-50s) Explain: "Main agent classifies; helper agent suggests rewrites and redacts PII." 
+5) (50-60s) Closing: "Repo link and README included. This tool helps moderation and content quality."
